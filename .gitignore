@@ -1,0 +1,21 @@
+# Build
+build/
+install/
+log/
+
+# ROS / Gazebo
+.ros/
+.gz/
+
+# IDEs
+.vscode/
+.vscode-server/
+
+# System
+.DS_Store
+*~
+
+# Python
+__pycache__/
+*.pyc
+
